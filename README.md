@@ -9,7 +9,7 @@ timeline feedback, and scratch control behavior.
 
 ## Files
 
-- `visman.json`: the scene payload
+- `scene.yaml`: the scene payload
 - `scene-meta.json`: public scene metadata
 - `presets/scratch/core-v1.json`: resource-backed scratch timeline presets
 
